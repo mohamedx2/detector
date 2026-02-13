@@ -1,0 +1,112 @@
+.lock-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.95);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(20px);
+}
+
+.lock-content {
+    max-width: 500px;
+    width: 90%;
+    padding: 60px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    border-color: var(--accent-red);
+}
+
+.lock-header h2 {
+    font-size: 24px;
+    margin: 16px 0 8px;
+    letter-spacing: 2px;
+    color: var(--accent-red);
+}
+
+.lock-header p {
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.timer-display {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.timer-value {
+    font-size: 64px;
+    font-weight: 800;
+    font-family: monospace;
+}
+
+.timer-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--text-secondary);
+}
+
+.intervention-tips {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.tip {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.emergency-trigger {
+    background: none;
+    border: 1px solid var(--glass-border);
+    color: var(--text-secondary);
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.emergency-trigger:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: var(--text-secondary);
+}
+
+.override-btns {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.confirm-btn,
+.cancel-btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    border: none;
+}
+
+.confirm-btn {
+    background: var(--accent-red);
+    color: white;
+}
+
+.cancel-btn {
+    background: var(--glass-border);
+    color: white;
+}

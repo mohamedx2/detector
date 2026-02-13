@@ -1,0 +1,216 @@
+.dashboard-container {
+    max-width: 1000px;
+    width: 95%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin: 0 auto;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand h1 {
+    font-size: 24px;
+    letter-spacing: 4px;
+    font-weight: 800;
+    color: var(--accent-cyan);
+}
+
+.status-badge {
+    padding: 8px 16px;
+    border-radius: 100px;
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.fatigue-gauge-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    flex: 1;
+}
+
+.main-display {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media (min-width: 768px) {
+    .main-display {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .mouse-canvas-container {
+        flex: 2;
+        height: 200px !important;
+    }
+}
+
+.fatigue-gauge {
+    position: relative;
+    width: 200px;
+    height: 200px;
+}
+
+.gauge-value {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.index-number {
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1;
+    font-family: var(--font-mono);
+    letter-spacing: -2px;
+}
+
+.index-label {
+    font-size: 8px;
+    color: var(--text-secondary);
+    letter-spacing: 2px;
+    margin-top: 4px;
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+}
+
+.metric-card {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    cursor: default;
+}
+
+.metric-card:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-secondary);
+}
+
+.card-icon {
+    color: var(--accent-cyan);
+}
+
+.card-label {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.card-value {
+    font-size: 28px;
+    font-weight: 700;
+    font-family: var(--font-mono);
+}
+
+.card-sub {
+    font-size: 11px;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.explanation-panel {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media (min-width: 768px) {
+    .explanation-panel {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .test-input-area,
+    .insights {
+        flex: 1;
+    }
+}
+
+.divider {
+    width: 1px;
+    height: 100%;
+    background: var(--glass-border);
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .divider {
+        display: block;
+    }
+}
+
+.test-textarea {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    border-radius: 8px;
+    color: white;
+    padding: 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    resize: none;
+    margin-top: 12px;
+    outline: none;
+}
+
+.test-textarea:focus {
+    border-color: var(--accent-cyan);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.explanation-panel h3 {
+    font-size: 11px;
+    margin-bottom: 8px;
+    color: var(--accent-cyan);
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.explanation-panel p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+}
