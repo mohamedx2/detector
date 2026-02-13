@@ -1,73 +1,56 @@
-# React + TypeScript + Vite
+# Sentinelle | Cognitive Fatigue Detector
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sentinelle is a state-of-the-art cognitive fatigue detection system that monitors interaction patterns in real-time to protect focus and well-being. Built with a "Privacy-First" approach, all analysis occurs locally on the user's machine using high-performance Web Workers.
 
-Currently, two official plugins are available:
+![Sentinelle Overview](file:///C:/Users/hamro/.gemini/antigravity/brain/59495438-765a-447a-bf7f-10092bf215e0/sentinelle_verification_1770947019284.webp)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Key Features
 
-## React Compiler
+### 🧠 Advanced Analytical Heuristics
+- **Neuromuscular Tremor Detection**: Analyzes high-frequency oscillations in mouse movement to detect physical and mental strain.
+- **Rhythm Entropy Analysis**: Tracks the Shannon Entropy of typing patterns; increasing irregularity is a primary indicator of cognitive drift.
+- **Adaptive Baseline Engine**: Automatically calibrates to each user's unique "focused" state during the first 30 seconds of activity.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🎨 Premium User Experience
+- **Glassmorphic Dashboard**: A high-fidelity, deep-space aesthetic designed to reduce visual stress.
+- **Precision Mapping**: Real-time canvas visualization of movement smoothness and path linearity.
+- **Mandatory Recovery Mode**: A secure, non-punitive intervention system that enforces rest when fatigue levels reach critical thresholds.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+- **Frontend**: React 19 + TypeScript
+- **Build Tool**: Vite
+- **Processing**: Multi-threaded Web Workers (for 0ms UI latency)
+- **Icons**: Lucide React
+- **Styling**: Vanilla CSS with Modern Tokens
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📦 Getting Started
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Prerequisites
+- [Node.js](https://nodejs.org/) (v18+)
+- [npm](https://www.npmjs.com/)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/mohamedx2/detector.git
+   cd detector
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Run in development mode:
+   ```bash
+   npm run dev
+   ```
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## ⚖️ How it Works
+Sentinelle calculates the **Fatigue Index** using a weighted fusion of behavioral signals:
+1. **Typing Rhythm** (Entropy & Interval Variance)
+2. **Error Dynamics** (Backspace frequency & Burst correction)
+3. **Motor Control** (Smoothness & Tremor frequency)
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+The system ignores the first 20-30 seconds of interaction to establish a baseline, then monitors deviations from this profile to detect early signs of burnout.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+*Created with focus by MohamedX*
